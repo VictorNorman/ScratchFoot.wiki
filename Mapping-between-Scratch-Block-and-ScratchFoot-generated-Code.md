@@ -63,7 +63,7 @@ Note that when you use this, the number Speed specified in the Greenfoot GUI wil
 ------------
 ![](http://i.imgur.com/wixFXWb.png)
 
-```
+```java
 while (true)      // forever loop
 {
     // forever loop block generated here
@@ -76,7 +76,7 @@ while (true)      // forever loop
 -------------
 
 ![](http://i.imgur.com/1JXV62R.png)
-```
+```java
 for (int i = 0; i < VALUE; i++) 
 {
     // block code generated here
@@ -91,7 +91,7 @@ If you use nested repeat blocks, you will need to replace the index variable nam
 -----------------
 
 ![](http://i.imgur.com/i8NfeDU.png)
-```
+```java
 if (BOOLEAN EXPRESSION) 
 {
     // block code generated here
@@ -100,7 +100,7 @@ if (BOOLEAN EXPRESSION)
 
 ------------------
 ![](http://i.imgur.com/TNiJ8un.png)
-```
+```java
 if (BOOLEAN EXPRESSION) 
 {
     // block code generated here
@@ -112,7 +112,7 @@ else
 ```
 ---------------------
 ![](http://i.imgur.com/zdvVhIo.png)
-```
+```java
 while (true) {
     if (BOOLEAN EXPRESSION)
         break;
@@ -124,7 +124,7 @@ while (true) {
 -------------
 
 ![](http://i.imgur.com/a2IHqJU.png)
-```
+```java
 while (! BOOLEAN EXPRESSION) {
     // block code generated here
     yield(s);
@@ -149,6 +149,7 @@ while (! BOOLEAN EXPRESSION) {
 ![](http://i.imgur.com/vnG1AYS.png)
 
 ```deleteThisClone();```
+
 
 ---------------
 
