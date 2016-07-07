@@ -22,11 +22,13 @@ Even worse, how do you code this up in Greenfoot?
 
 ![](http://i.imgur.com/exuwFOU.png?1)
 
-Do you write
+If the following were possible, would you write something like
 ```
 move(3);
 turn(45);
 wait(1);
 ```
-in the ```act()``` method?  If you try that, you'll see that it is not the same.
+in the ```act()``` method?  If you try that, you'll see that it does not produce the same behavior as in Scratch.
+
+
 
