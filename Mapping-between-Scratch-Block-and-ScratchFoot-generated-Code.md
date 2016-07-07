@@ -147,7 +147,5 @@ while (! BOOLEAN EXPRESSION) {
 --------------
 
 ![](http://i.imgur.com/vnG1AYS.png)
-```deleteThisClone();```
----------------
 
-hi
+```deleteThisClone();```
