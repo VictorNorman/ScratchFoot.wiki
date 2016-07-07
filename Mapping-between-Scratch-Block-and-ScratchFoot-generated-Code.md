@@ -1,7 +1,7 @@
 
 # Scratch block and corresponding generated Java code.
 
-## Control blocks
+## Event blocks
 
 ![](http://vignette2.wikia.nocookie.net/scratch/images/e/e7/Whenflagclicked.gif/revision/latest?cb=20100409180602) 
 
@@ -54,6 +54,9 @@ public void whenIStartAsACloneCb0(Sequence s) {
 }
 ```
 -----------
+
+## Control blocks
+
 ![](http://i.imgur.com/B0hTfDi.png)
 
 ```wait(s, 1);```
