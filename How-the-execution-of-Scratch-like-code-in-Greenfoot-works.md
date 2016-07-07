@@ -12,4 +12,4 @@ While on the surface Scratch and Greenfoot look very similar, their execution mo
 
 Making Greenfoot behave the way that Scratch programmers are used to is difficult.  Consider code like this:
 
-![](http://i.imgur.com/3dGGlnv.png)
+![](http://i.imgur.com/3dGGlnv.png?1)
