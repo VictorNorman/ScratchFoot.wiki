@@ -1,3 +1,5 @@
+## Background
+
 Scratch and Greenfoot share many similarities:
 
 * They both have a 2-dimensional "canvas".
