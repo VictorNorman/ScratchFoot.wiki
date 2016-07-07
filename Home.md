@@ -1,1 +1,1 @@
-Welcome to the ScratchFoot wiki!
+[Scratch blocks and corresponding generated Java code](https://github.com/VictorNorman/ScratchFoot/wiki/Mapping-between-Scratch-Block-and-ScratchFoot-generated-Code#scratch-block-and-corresponding-generated-java-code)
