@@ -1,5 +1,7 @@
 
-#### Scratch Block, and corresponding generated Java code.
+#### Scratch block and corresponding generated Java code.
+
+##### Control blocks
 
 ![](http://vignette2.wikia.nocookie.net/scratch/images/e/e7/Whenflagclicked.gif/revision/latest?cb=20100409180602) 
 
@@ -151,3 +153,5 @@ while (! BOOLEAN EXPRESSION) {
 ```java
 deleteThisClone();
 ```
+
+--------------
