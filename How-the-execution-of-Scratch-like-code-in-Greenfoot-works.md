@@ -13,3 +13,11 @@ While on the surface Scratch and Greenfoot look very similar, their execution mo
 Making Greenfoot behave the way that Scratch programmers are used to is difficult.  Consider code like this:
 
 ![](http://i.imgur.com/3dGGlnv.png?1)
+
+The code has basically two parts: an initialization section followed by a forever loop.
+
+In Greenfoot, we might code this up by creating a constructor for the Actor (something that isn't there by default) and putting the initialization code in the constructor, and then putting the statements inside the forever loop into the act() code.  That's a very different model than students are used to.
+
+Even worse, how do you code this up in Greenfoot?
+
+![](http://i.imgur.com/8W74gwY.png?1)
