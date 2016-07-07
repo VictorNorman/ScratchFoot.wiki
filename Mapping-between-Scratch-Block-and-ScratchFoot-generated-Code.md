@@ -111,3 +111,44 @@ else
 }
 ```
 ---------------------
+![](http://i.imgur.com/zdvVhIo.png)
+```
+while (true) {
+    if (BOOLEAN EXPRESSION)
+        break;
+    yield(s);
+}
+```
+**Always** leave the ```yield(s);``` call in the loop.  If this is removed, no other scripts will run.
+
+-------------
+
+![](http://i.imgur.com/a2IHqJU.png)
+```
+while (! BOOLEAN EXPRESSION) {
+    // block code generated here
+    yield(s);
+}
+```
+**Always** leave the ```yield(s);``` call in the loop.  If this is removed, no other scripts will run.
+
+-------------
+
+![](http://i.imgur.com/UsXE83Y.png)
+
+```stopAll();``` or ```stopThisScript();``` or ```stopOtherScriptsInSprite();``` depending on the choice.
+
+-------------
+
+![](http://i.imgur.com/8YmKr7F.png)
+
+```createCloneOfMyself();``` or ```createCloneOf("SpriteName");``` depending on the choice.
+
+--------------
+
+![](http://i.imgur.com/vnG1AYS.png)
+
+```deleteThisClone();```
+
+---------------
+
