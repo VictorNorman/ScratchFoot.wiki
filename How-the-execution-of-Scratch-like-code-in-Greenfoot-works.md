@@ -20,4 +20,13 @@ In Greenfoot, we might code this up by creating a constructor for the Actor (som
 
 Even worse, how do you code this up in Greenfoot?
 
-![](http://i.imgur.com/8W74gwY.png?1)
+![](http://i.imgur.com/exuwFOU.png?1)
+
+Do you write
+```
+move(3);
+turn(45);
+wait(1);
+```
+in the ```act()``` method?  If you try that, you'll see that it is not the same.
+
