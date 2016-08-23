@@ -44,4 +44,29 @@ Scratch's "hat" blocks, like ```when Green Flag Clicked```, ```when I Receive Me
 
 In the ```Scratch``` class, we have created a concept of a **_Sequence_**.  A Sequence is an opaque object that represents an executable script in Scratch. The ScratchFoot callback code needs to pass this Sequence back to Greenfoot whenever the code makes a call like ```wait()```, ```glideTo()```, or ```broadcastAndWait()```.  Additionally, every "forever" or "repeat" loop in a callback must make a ```yield()``` call within the loop, passing back the Sequence object.  ```yield()```, implemented in Scratch, does as you might expect: it allows any other pending active thread to run.  (In Operating Systems terms, this is called "cooperative multitasking."
 
+An example is in order.  ScratchFoot would convert the example Scratch scripts given above into this code:
 
+```java
+public void whenFlagClickedCb0(Sequence s) 
+{
+    while (1) {    // forever loop
+        move(3);
+        yield(s);
+}
+
+public void whenFlagClickedCb1(Sequence s)
+{
+    while (1) {    // forever loop
+        turnRight(45);
+        wait(s, 1);
+        yield(s);
+    }
+}
+
+public TheConstructor()
+{
+    // register callbacks to be called when the scenario is started.
+    whenFlagClicked("whenFlagClickedCb0");
+    whenFlagClicked("whenFlagClickedCb1");
+}
+```
