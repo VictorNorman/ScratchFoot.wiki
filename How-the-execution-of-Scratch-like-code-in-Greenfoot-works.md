@@ -44,7 +44,7 @@ Scratch's "hat" blocks, like ```when Green Flag Clicked```, ```when I Receive Me
 
 In the ```Scratch``` class, we have created a concept of a **_Sequence_**.  A Sequence is an opaque object that represents an executable script in Scratch. The ScratchFoot callback code needs to pass this Sequence back to Greenfoot whenever the code makes a call like ```wait()```, ```glideTo()```, or ```broadcastAndWait()```.  Additionally, every "forever" or "repeat" loop in a callback must make a ```yield()``` call within the loop, passing back the Sequence object.  ```yield()```, implemented in Scratch, does as you might expect: it allows any other pending active thread to run.  (In Operating Systems terms, this is called "cooperative multitasking."
 
-An example is in order.  ScratchFoot would convert the example Scratch scripts given above into this code:
+An example is in order.  ScratchFoot would convert the example Scratch scripts given above into this code, which would be found in the class that is a subclass of ```Actor```:
 
 ```java
 public TheConstructor()
