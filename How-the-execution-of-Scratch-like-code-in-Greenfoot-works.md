@@ -47,6 +47,13 @@ In the ```Scratch``` class, we have created a concept of a **_Sequence_**.  A Se
 An example is in order.  ScratchFoot would convert the example Scratch scripts given above into this code:
 
 ```java
+public TheConstructor()
+{
+    // register callbacks to be called when the scenario is started.
+    whenFlagClicked("whenFlagClickedCb0");
+    whenFlagClicked("whenFlagClickedCb1");
+}
+
 public void whenFlagClickedCb0(Sequence s) 
 {
     while (1) {    // forever loop
@@ -61,12 +68,5 @@ public void whenFlagClickedCb1(Sequence s)
         wait(s, 1);
         yield(s);
     }
-}
-
-public TheConstructor()
-{
-    // register callbacks to be called when the scenario is started.
-    whenFlagClicked("whenFlagClickedCb0");
-    whenFlagClicked("whenFlagClickedCb1");
 }
 ```
