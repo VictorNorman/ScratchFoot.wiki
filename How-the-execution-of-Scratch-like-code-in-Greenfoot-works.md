@@ -59,6 +59,7 @@ public void whenFlagClickedCb0(Sequence s)
     while (1) {    // forever loop
         move(3);
         yield(s);
+    }
 }
 
 public void whenFlagClickedCb1(Sequence s)
@@ -70,3 +71,4 @@ public void whenFlagClickedCb1(Sequence s)
     }
 }
 ```
+
