@@ -1,7 +1,7 @@
 # The sequence class 
 The sequence class contains several fields
 ## sequenceLock
-The sequenceLock is a java Object. This is used to control the execution of the threads by calling wait() to suspend execution, and notify() to wake another thread up.
+The sequenceLock is a java Object. This is used to control the execution of the threads by calling wait() to suspend execution, and notify() to wake this thread back up.
 ## terminated
 A boolean that tracks whether the sequence has finished its execution. This is checked in the scratch Act method, and any sequence with terminated = true will be removed from the list. 
 ## triggered
